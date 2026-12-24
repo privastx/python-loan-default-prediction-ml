@@ -2,6 +2,14 @@
 
 End-to-end ML application that predicts loan default risk using an XGBoost model (compared against a Logistic Regression baseline), served via FastAPI with an interactive Streamlit frontend.
 
+<div align="center">
+  <img src="docs/screenshot/screenshot.png">
+</div>
+
+<div align="center">
+  <img src="docs/screenshot/screenshot1.png">
+</div>
+
 ## Technology Stack
 
 - **Python** — Data processing, feature engineering, model development
