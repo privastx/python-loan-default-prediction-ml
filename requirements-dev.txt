@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Development & interactive tools
+jupyterlab>=4.0.0
+ipykernel>=6.0.0
